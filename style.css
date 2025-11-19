@@ -62,3 +62,29 @@ button {
     border-radius: 8px; 
     
 }
+
+.secondcage {
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-bottom: 100px; 
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937 ;
+    display: flex; 
+    justify-content: center; 
+}
+
+.white {
+    display: flex; 
+    justify-content: center; 
+    gap: 3rem; 
+    color: rgb(91, 89, 89);
+    
+}
+ 
+ .box1, .box2, .box3, .box4 {
+    width: 100px; 
+ }
