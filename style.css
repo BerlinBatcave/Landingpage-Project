@@ -88,3 +88,49 @@ h2 {
  .box1, .box2, .box3, .box4 {
     width: 100px; 
  }
+
+ .thirdcage {
+    background-color: #E5E7EB; 
+    padding: 100px 200px; 
+
+ }
+
+ q {
+    font-size: 36px; 
+    font-weight: 300;
+    color: #1F2937; 
+ }
+
+ .havamal {
+    font-size: 20px; 
+    font-weight: bold;
+    display: flex; 
+    justify-content: flex-end;
+    padding-top: 10px; 
+ }
+
+ .fourthcage {
+    background-color: #3882F6;
+    margin: 80px 150px; 
+    padding: 30px 80px;
+    border-radius: 8px;
+    display: flex; 
+    justify-content: space-between;
+ }
+ .action {
+    font-weight: bold;
+    color: #F9FaF8;
+ }
+
+ .sign {
+    color: #E5E7EB;
+    font-size: 13px; 
+ }
+
+ .up {
+    border-radius: 8px;
+    border: 2px solid #F9FAF8; 
+    font-size: 12px; 
+    padding: 5px 20px
+
+ }
